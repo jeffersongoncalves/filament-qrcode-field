@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       cssnano:
-        specifier: ^10.0.0
-        version: 10.0.0(postcss@8.5.34)
+        specifier: ^10.0.1
+        version: 10.0.1(postcss@8.5.34)
       postcss:
         specifier: ^8.5.34
         version: 8.5.34
@@ -77,11 +77,11 @@ packages:
     engines: {node: '>=4'}
     hasBin: true
 
-  cssnano@10.0.0:
-    resolution: {integrity: sha512-Ic7KNIMa4syYihwK6OwjdTuqi/XuYUMHeOi1rwFT40wkPhlQ6XOPc3rGcooGdinq0eJIKZh1YSmt5mCySs9wQg==}
+  cssnano@10.0.1:
+    resolution: {integrity: sha512-DQme3LsWE8PlaM4pyNY4XeCtRTLBSm1I82ovKUPcZHtsnHYbgxvxgGm187J+tyTj7j0zoWCOKClvJR/ugMu2MQ==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
     peerDependencies:
-      postcss: ^8.5.29
+      postcss: ^8.5.34
 
   dependency-graph@1.0.0:
     resolution: {integrity: sha512-cW3gggJ28HZ/LExwxP2B++aiKxhJXMSIt9K48FOXQkm+vuG5gyatXnLsONRJdzO/7VfjDIiaOOa/bs4l464Lwg==}
@@ -299,7 +299,7 @@ snapshots:
 
   cssesc@3.0.0: {}
 
-  cssnano@10.0.0(postcss@8.5.34):
+  cssnano@10.0.1(postcss@8.5.34):
     dependencies:
       '@colordx/core': 7.5.0
       '@csstools/css-tokenizer': 4.0.3
