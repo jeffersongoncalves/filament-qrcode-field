@@ -4,8 +4,8 @@
         "build": "postcss resources/css/index.css -o resources/dist/filament-qrcode-field.css"
     },
     "devDependencies": {
-        "cssnano": "^10.0.1",
-        "postcss": "^8.5.34",
+        "cssnano": "^10.1.1",
+        "postcss": "^8.5.35",
         "postcss-cli": "^12.0.0",
         "postcss-nesting": "^14.0.3"
     }
